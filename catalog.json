@@ -1,0 +1,210 @@
+[
+  {
+    "name": "BlueSail 3D Studio",
+    "url": "https://bluesail3d-studio.vercel.app/",
+    "group": "studio",
+    "desc": "Experiencia 3D integral",
+    "repo": "bluesail3d-studio",
+    "ok": true
+  },
+  {
+    "name": "HyperGL 2027",
+    "url": "https://catamaran-hypergl-2027.vercel.app/",
+    "group": "advanced",
+    "desc": "Experiencia gráfica",
+    "repo": null,
+    "ok": true
+  },
+  {
+    "name": "Atelier 2027",
+    "url": "https://catamaran-atelier-2027.vercel.app/",
+    "group": "advanced",
+    "desc": "Edición Atelier",
+    "repo": null,
+    "ok": true
+  },
+  {
+    "name": "Atelier Photos",
+    "url": "https://catamaran-atelier-photos.vercel.app/",
+    "group": "advanced",
+    "desc": "Edición fotográfica",
+    "repo": null,
+    "ok": true
+  },
+  {
+    "name": "Max V4",
+    "url": "https://catamaran-max-v4.vercel.app/",
+    "group": "advanced",
+    "desc": "Versión MAX",
+    "repo": null,
+    "ok": true
+  },
+  {
+    "name": "Main Motion",
+    "url": "https://catamaran-main-motion.vercel.app/",
+    "group": "advanced",
+    "desc": "Edición Motion",
+    "repo": null,
+    "ok": true
+  },
+  {
+    "name": "Second Editorial",
+    "url": "https://catamaran-second-editorial.vercel.app/",
+    "group": "advanced",
+    "desc": "Edición editorial",
+    "repo": null,
+    "ok": true
+  },
+  {
+    "name": "Despedidas Lloret V3",
+    "url": "https://despedidas-lloret-v3.vercel.app/",
+    "group": "advanced",
+    "desc": "Eventos náuticos",
+    "repo": null,
+    "ok": true
+  },
+  {
+    "name": "Refit V3",
+    "url": "https://costa-brava-refit-v3.vercel.app/",
+    "group": "advanced",
+    "desc": "Edición Refit",
+    "repo": null,
+    "ok": true
+  },
+  {
+    "name": "Catamaran Lloret V3",
+    "url": "https://catamaran-lloret-v3.vercel.app/",
+    "group": "advanced",
+    "desc": "Edición Lloret",
+    "repo": null,
+    "ok": true
+  },
+  {
+    "name": "Catamaran Two",
+    "url": "https://catamaran-two.vercel.app/",
+    "group": "archive",
+    "desc": "Índice de previsualización Refit",
+    "repo": null,
+    "ok": true
+  },
+  {
+    "name": "Refit Catamaran",
+    "url": "https://costa-brava-refit-catamaran.vercel.app/apps/catamaran/es/index.html",
+    "group": "archive",
+    "desc": "Versión comercial",
+    "repo": "costa-brava-refit",
+    "ok": true
+  },
+  {
+    "name": "Refit Despedidas",
+    "url": "https://costa-brava-refit-despedidas.vercel.app/apps/despedidas/es/index.html",
+    "group": "archive",
+    "desc": "Versión eventos",
+    "repo": "costa-brava-refit",
+    "ok": true
+  },
+  {
+    "name": "BlueSail 3D",
+    "url": "https://bluesail3d.vercel.app/",
+    "group": "archive",
+    "desc": "Versión WebGL",
+    "repo": "bluesail3d",
+    "ok": true
+  },
+  {
+    "name": "Catamaran Costa Brava",
+    "url": "https://catamaran-costa-brava.vercel.app/",
+    "group": "archive",
+    "desc": "Versión comercial",
+    "repo": "catamaran-costa-brava",
+    "ok": true
+  },
+  {
+    "name": "BlueSail Costa Brava",
+    "url": "https://bluesail-costa-brava.vercel.app/",
+    "group": "archive",
+    "desc": "Versión comercial",
+    "repo": "bluesail-costa-brava",
+    "ok": true
+  },
+  {
+    "name": "Despedidas Costa Brava",
+    "url": "https://despedidas-costa-brava.vercel.app/",
+    "group": "archive",
+    "desc": "Versión eventos",
+    "repo": "despedidas-costa-brava",
+    "ok": true
+  },
+  {
+    "name": "Despedidas Lloret V1",
+    "url": "https://despedidas-lloret-v1.vercel.app/",
+    "group": "archive",
+    "desc": "Primera edición",
+    "repo": null,
+    "ok": true
+  },
+  {
+    "name": "Lloret Refit V1",
+    "url": "https://lloret-refit-v1.vercel.app/",
+    "group": "archive",
+    "desc": "Primera edición",
+    "repo": null,
+    "ok": true
+  },
+  {
+    "name": "Costa Brava Refit V1",
+    "url": "https://costa-brava-refit-v1.vercel.app/",
+    "group": "archive",
+    "desc": "Primera edición",
+    "repo": null,
+    "ok": true
+  },
+  {
+    "name": "Catamaran Lloret V1",
+    "url": "https://catamaran-lloret-v1.vercel.app/",
+    "group": "archive",
+    "desc": "Primera edición",
+    "repo": null,
+    "ok": true
+  },
+  {
+    "name": "Lloret Refit V2 Preview",
+    "url": "https://lloret-refit-v2-preview.vercel.app/",
+    "group": "archive",
+    "desc": "Vista previa",
+    "repo": null,
+    "ok": true
+  },
+  {
+    "name": "Lloret Refit V2 · 11/12",
+    "url": "https://lloret-refit-v2-preview-20261211-15.vercel.app/",
+    "group": "archive",
+    "desc": "Vista previa archivada",
+    "repo": null,
+    "ok": true
+  },
+  {
+    "name": "Version Phone",
+    "url": "https://bluesail-version-phone.vercel.app/",
+    "group": "tools",
+    "desc": "Lanzador anterior",
+    "repo": null,
+    "ok": true
+  },
+  {
+    "name": "Costa Brava Icons",
+    "url": "https://costa-brava-icons-xi.vercel.app/",
+    "group": "tools",
+    "desc": "Biblioteca SVG",
+    "repo": "costa-brava-icons",
+    "ok": true
+  },
+  {
+    "name": "Icons · otra edición",
+    "url": "https://costa-brava-icons.vercel.app/",
+    "group": "tools",
+    "desc": "Catálogo alternativo",
+    "repo": null,
+    "ok": true
+  }
+]

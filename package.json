@@ -1,0 +1,10 @@
+{
+  "name": "bluesails-phone",
+  "version": "1.1.0",
+  "private": true,
+  "license": "UNLICENSED",
+  "description": "BlueSails Fleet OS — lanzador móvil estilo teléfono (última versión primero) de las webs BlueSails / Costa Brava.",
+  "scripts": {
+    "test": "node --check app.js"
+  }
+}
