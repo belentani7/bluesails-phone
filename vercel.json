@@ -1,0 +1,7 @@
+{
+  "buildCommand": "echo 'static site - no build'",
+  "outputDirectory": ".",
+  "devCommand": "echo 'static site - no dev server'",
+  "installCommand": "echo 'no dependencies'",
+  "framework": null
+}
