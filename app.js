@@ -15,14 +15,14 @@ var SVG = {
 };
 
 var APPS = [
-  { name: 'Catamaran',       repo: 'catamaran-costa-brava',  icon: 'sail',    color: '#199b97', web: 'https://catamaran-costa-brava.vercel.app' },
-  { name: 'BlueSail 3D',     repo: 'bluesail3d',             icon: 'cube',    color: '#1474ac', web: 'https://bluesail3d.vercel.app' },
-  { name: 'BlueSail',        repo: 'bluesail-costa-brava',   icon: 'compass', color: '#147bbf', web: 'https://bluesail-costa-brava.vercel.app' },
-  { name: 'Despedidas',      repo: 'despedidas-costa-brava', icon: 'heart',   color: '#c36550', web: 'https://despedidas-costa-brava.vercel.app' },
-  { name: 'Refit Catamaran', repo: 'costa-brava-refit',      icon: 'anchor',  color: '#8866c2', web: 'https://costa-brava-refit-catamaran.vercel.app' },
-  { name: 'Refit Despedidas',repo: 'costa-brava-refit',      icon: 'star',    color: '#ad567e', web: 'https://costa-brava-refit-despedidas.vercel.app' },
-  { name: '3D Studio',       repo: 'bluesail3d-studio',      icon: 'layers',  color: '#168ca9', web: 'https://bluesail3d-studio.vercel.app' },
-  { name: 'Icons',           repo: 'costa-brava-icons',      icon: 'grid',    color: '#397e93', web: 'https://costa-brava-icons.vercel.app' }
+  { name: 'Catamaran Costa Brava',       repo: 'catamaran-costa-brava',  icon: 'sail',    color: '#199b97', web: 'https://catamaran-costa-brava-5rahq0juv-belentani7pedro-6758s-projects.vercel.app' },
+  { name: 'BlueSail 3D',                 repo: 'bluesail3d',             icon: 'cube',    color: '#1474ac', web: 'https://bluesail3d-7ct9ye0rj-belentani7pedro-6758s-projects.vercel.app' },
+  { name: 'BlueSail Costa Brava',        repo: 'bluesail-costa-brava',   icon: 'compass', color: '#147bbf', web: 'https://bluesail-costa-brava-c2kzo99aa-belentani7pedro-6758s-projects.vercel.app' },
+  { name: 'Despedidas Costa Brava',      repo: 'despedidas-costa-brava', icon: 'heart',   color: '#c36550', web: 'https://despedidas-costa-brava-mf4r5fpmg-belentani7pedro-6758s-projects.vercel.app' },
+  { name: 'Refit Catamaran',             repo: 'costa-brava-refit',      icon: 'anchor',  color: '#8866c2', web: 'https://costa-brava-refit-catamaran-20pg66b5y.vercel.app' },
+  { name: 'Refit Despedidas',            repo: 'costa-brava-refit',      icon: 'star',    color: '#ad567e', web: 'https://costa-brava-refit-despedidas-jd57ezpbj.vercel.app' },
+  { name: 'BlueSail 3D Studio',          repo: 'bluesail3d-studio',      icon: 'layers',  color: '#168ca9', web: 'https://bluesail3d-studio-547dnkczv-belentani7pedro-6758s-projects.vercel.app' },
+  { name: 'Costa Brava Icons',           repo: 'costa-brava-icons',      icon: 'grid',    color: '#397e93', web: 'https://icons-6a9x5su5q-belentani7pedro-6758s-projects.vercel.app' }
 ];
 
 var root = document.querySelector('#apps');
@@ -94,8 +94,7 @@ var VARIANTS = [
   { name: 'Second Editorial', url: 'https://catamaran-second-editorial.vercel.app/' },
   { name: 'Main Motion', url: 'https://catamaran-main-motion.vercel.app/' },
   { name: 'Despedidas Lloret V3', url: 'https://despedidas-lloret-v3.vercel.app/' },
-  { name: 'HyperGL 2027', url: 'https://catamaran-hypergl-2027.vercel.app/' },
-  { name: 'Version Phone', url: 'https://bluesail-version-phone.vercel.app/' }
+  { name: 'HyperGL 2027', url: 'https://catamaran-hypergl-2027.vercel.app/' }
 ];
 
 var variantsSection = el('section', 'variants');
