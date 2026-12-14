@@ -89,7 +89,7 @@
   },
   {
     "name": "Refit Catamaran",
-    "url": "https://costa-brava-refit-catamaran.vercel.app/",
+    "url": "https://costa-brava-refit-catamaran.vercel.app/apps/catamaran/es/index.html",
     "group": "archive",
     "desc": "Versión comercial",
     "repo": "costa-brava-refit",
@@ -97,7 +97,7 @@
   },
   {
     "name": "Refit Despedidas",
-    "url": "https://costa-brava-refit-despedidas.vercel.app/",
+    "url": "https://costa-brava-refit-despedidas.vercel.app/apps/despedidas/es/index.html",
     "group": "archive",
     "desc": "Versión eventos",
     "repo": "costa-brava-refit",

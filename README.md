@@ -9,8 +9,8 @@ en producción en Vercel y el enlace «Código» abre el código fuente.
 - **Principal** — BlueSail 3D Studio, destacada: es la última versión subida.
 - **Ediciones avanzadas** — HyperGL 2027, Atelier 2027 / Photos, Max V4, Main Motion,
   Second Editorial, Despedidas Lloret V3, Refit V3, Catamaran Lloret V3.
-- **Archivo de versiones** — las antiguas (V1, previews, Refit, BlueSail Costa Brava…)
-  se conservan al fondo, sin eliminarlas.
+- **Archivo de versiones** — las ediciones anteriores se conservan en un apartado
+  plegado al inicio. El buscador, los filtros y los favoritos muestran sus coincidencias.
 - **Herramientas** — Version Phone y Costa Brava Icons.
 
 El catálogo completo (26 versiones verificadas vivas) vive en `catalog.json`;
@@ -23,7 +23,8 @@ favoritos, recientes, vista lista/iconos y tema claro/oscuro.
 | Catamarán | catamaran-costa-brava.vercel.app | catamaran-costa-brava |
 | 3D | bluesail3d.vercel.app | bluesail3d |
 | Despedidas | despedidas-costa-brava.vercel.app | despedidas-costa-brava |
-| Refit | costa-brava-refit-catamaran.vercel.app | costa-brava-refit |
+| Refit Catamarán | costa-brava-refit-catamaran.vercel.app/apps/catamaran/es/index.html | costa-brava-refit |
+| Refit Despedidas | costa-brava-refit-despedidas.vercel.app/apps/despedidas/es/index.html | costa-brava-refit |
 | Icons | costa-brava-icons.vercel.app | costa-brava-icons |
 | Antigua | bluesail-costa-brava.vercel.app | bluesail-costa-brava |
 
