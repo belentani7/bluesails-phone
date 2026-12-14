@@ -1,7 +1,7 @@
 const repos=[
 {name:'Catamaran',repo:'catamaran-costa-brava',icon:'\u26F5',color:'#199b97',web:'https://catamaran-costa-brava.vercel.app'},
-{name:'BlueSail 3D',repo:'bluesail3d',icon:'\u25C8',color:'#1474ac'},
-{name:'BlueSail',repo:'bluesail-costa-brava',icon:'\u2248',color:'#147bbf'},
+{name:'BlueSail 3D',repo:'bluesail3d',icon:'\u25C8',color:'#1474ac',web:'https://bluesail3d.vercel.app'},
+{name:'BlueSail',repo:'bluesail-costa-brava',icon:'\u2248',color:'#147bbf',web:'https://bluesail-costa-brava.vercel.app'},
 {name:'Despedidas',repo:'despedidas-costa-brava',icon:'\u2726',color:'#c36550',web:'https://despedidas-costa-brava.vercel.app'},
 {name:'Refit Catamaran',repo:'costa-brava-refit',icon:'\u2693',color:'#8866c2',web:'https://costa-brava-refit-catamaran.vercel.app'},
 {name:'Refit Despedidas',repo:'costa-brava-refit',icon:'\u2605',color:'#ad567e',web:'https://costa-brava-refit-despedidas.vercel.app'},
