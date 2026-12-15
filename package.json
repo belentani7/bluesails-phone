@@ -3,8 +3,9 @@
   "version": "1.1.0",
   "private": true,
   "license": "UNLICENSED",
-  "description": "BlueSails Fleet OS — lanzador móvil estilo teléfono (última versión primero) de las webs BlueSails / Costa Brava.",
+  "description": "BlueSails Fleet OS \u2014 lanzador m\u00f3vil estilo tel\u00e9fono (\u00faltima versi\u00f3n primero) de las webs BlueSails / Costa Brava.",
   "scripts": {
-    "test": "node --check app.js"
+    "test": "node --check app.js",
+    "max:dev": "node -e \"console.log('Belentani MAX+: Tutor IA, Voz y Terminal Win activos.\")\""
   }
 }
