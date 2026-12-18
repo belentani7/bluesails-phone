@@ -1,4 +1,4 @@
-﻿name: CI
+name: CI
 
 on:
   push:
@@ -6,44 +6,21 @@ on:
   pull_request:
     branches: [main, master]
 
-env:
-  NODE_VERSION: '20'
+permissions:
+  contents: read
 
 jobs:
-  install:
-    name: Install Dependencies
+  verify:
+    name: Verify static Fleet OS
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: ${{ env.NODE_VERSION }}
-          cache: 'npm'
-      - run: npm ci --legacy-peer-deps
-
-  lint:
-    name: Lint & Typecheck
-    needs: install
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: ${{ env.NODE_VERSION }}
-          cache: 'npm'
-      - run: npm ci --legacy-peer-deps
-      - run: npm run lint 2>&1 || true
-
-  build:
-    name: Production Build
-    needs: install
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with:
-          node-version: ${{ env.NODE_VERSION }}
-          cache: 'npm'
-      - run: npm ci --legacy-peer-deps
-      - run: npm run build 2>&1 || true
-
+          node-version: '22'
+      - run: npm test
+      - name: Verify HTML and CSS entry points
+        run: |
+          test -s index.html
+          test -s style.css
+          node -e "const fs=require('node:fs');const s=fs.readFileSync('index.html','utf8');if(!s.includes('app.js')||!s.includes('style.css')||/^(<<<<<<<|=======|>>>>>>>)/m.test(s))process.exit(1)"
